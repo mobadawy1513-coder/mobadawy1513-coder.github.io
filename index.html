@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مغاسل واشتك | WashTech Laundries — الرياض</title>
+  <meta name="description" content="مغاسل واشتك (WashTech Laundries) بالرياض — استلام وتوصيل الملابس من باب البيت، غسيل وكوي، تنظيف جاف، وخدمة مستعجلة خلال 6 ساعات." />
+  <!-- GOOGLE_SITE_VERIFICATION_TAG: ضع كود التحقق من Google Search Console هنا -->
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #1d4ed8;
+      --primary-dark: #1e3a8a;
+      --accent: #0284c7;
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--primary-dark);
+      line-height: 1.2;
+    }
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn-primary { background: var(--primary); color: var(--white); }
+    .btn-green { background: #16a34a; color: var(--white); }
+    .btn-outline {
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 55%, #0284c7 100%);
+      color: var(--white);
+      padding: 58px 0 64px;
+      text-align: center;
+    }
+    .hero-logo {
+      width: 110px;
+      height: 110px;
+      background: var(--white);
+      border-radius: 26px;
+      padding: 10px;
+      margin: 0 auto 18px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
+    }
+    .hero-logo img { width: 100%; height: 100%; object-fit: contain; }
+    .hero h1 { font-size: 2.15rem; font-weight: 900; margin-bottom: 10px; }
+    .hero p.tagline {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: #dbeafe;
+      max-width: 680px;
+      margin: 0 auto 24px;
+    }
+    .hero-cta {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    section { padding: 48px 0; }
+    .section-title {
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: var(--text);
+      margin-bottom: 8px;
+      text-align: center;
+    }
+    .section-sub {
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 28px;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: #eff6ff;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+    .card h3 { font-size: 1.05rem; font-weight: 900; margin-bottom: 6px; }
+    .card p { font-size: 0.9rem; color: var(--muted); font-weight: 600; }
+
+    .branches {
+      background: var(--white);
+      border: 1px solid #bfdbfe;
+      border-radius: 22px;
+      padding: 26px;
+    }
+    .branch-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 14px;
+    }
+    .pill {
+      background: #eff6ff;
+      color: var(--primary-dark);
+      border: 1px solid #bfdbfe;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: var(--white);
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+    .contact-box h2 { font-size: 1.5rem; font-weight: 900; margin-bottom: 8px; }
+    .contact-box p { color: #cbd5e1; margin-bottom: 20px; font-weight: 600; }
+    .contact-grid {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    footer {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 26px 0;
+      margin-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .footer-links a { color: var(--primary); font-weight: 800; }
+    .footer-links a:hover { text-decoration: underline; }
+    .en-only { display: none; }
+    html[lang="en"] .ar-only { display: none; }
+    html[lang="en"] .en-only { display: inline; }
+    html[lang="en"] .en-block { display: block; }
+    .en-block { display: none; }
+    html[lang="en"] .ar-block { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="logo.png" alt="WashTech Laundries Logo" />
+        <div>
+          <div class="brand-title">
+            <span class="ar-only">مغاسل واشتك</span>
+            <span class="en-only">WashTech Laundries</span>
+          </div>
+          <div class="brand-sub">WASHTECH LAUNDRIES • RIYADH</div>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-outline" onclick="toggleLang()" id="langBtn">English</button>
+        <a class="btn btn-green" href="https://wa.me/966539003636" target="_blank" rel="noopener">
+          <span class="ar-only">واتساب 0539003636</span>
+          <span class="en-only">WhatsApp 0539003636</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-logo">
+        <img src="logo.png" alt="WashTech Laundries" />
+      </div>
+      <h1>
+        <span class="ar-only">مرحباً بك في مغاسل واشتك</span>
+        <span class="en-only">Welcome to WashTech Laundries</span>
+      </h1>
+      <p class="tagline">
+        <span class="ar-only">مع مغاسل واشتك.. سلمنا غسيلك وريح بالك. استلام وتوصيل احترافي من باب بيتك في الرياض مع تتبع لحظي وفاتورة PDF فورية.</span>
+        <span class="en-only">With WashTech Laundries, hand us your laundry and relax. Door-to-door pickup &amp; delivery in Riyadh with live tracking and instant PDF invoices.</span>
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-green" href="https://wa.me/966539003636" target="_blank" rel="noopener">
+          <span class="ar-only">تواصل معنا عبر واتساب</span>
+          <span class="en-only">Contact on WhatsApp</span>
+        </a>
+        <a class="btn btn-outline" href="tel:0539003636" style="background:#ffffff;color:#1e3a8a;">
+          <span class="ar-only">اتصل: 0539003636</span>
+          <span class="en-only">Call: 0539003636</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">
+        <span class="ar-only">خدمات مغاسل واشتك</span>
+        <span class="en-only">Our Laundry Services</span>
+      </h2>
+      <p class="section-sub">
+        <span class="ar-only">عناية فائقة بملابسك ومفروشاتك بأحدث التقنيات في مدينة الرياض</span>
+        <span class="en-only">Premium garment, shoe, and bedding care across Riyadh</span>
+      </p>
+      <div class="grid">
+        <div class="card">
+          <div class="card-icon">🧺</div>
+          <h3><span class="ar-only">غسيل وكوي احترافي</span><span class="en-only">Wash &amp; Steam Iron</span></h3>
+          <p><span class="ar-only">تنظيف عميق وكوي بالبخار للثياب، الشماغ، العبايات، وملابس العائلة بالكامل.</span><span class="en-only">Deep cleaning and crisp steam pressing for thobes, abayas, and everyday wear.</span></p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3><span class="ar-only">خدمة مستعجل 6 ساعات</span><span class="en-only">6-Hour Express Service</span></h3>
+          <p><span class="ar-only">استلم ملابسك نظيفة ومكوية في نفس اليوم خلال 6 ساعات فقط.</span><span class="en-only">Same-day turnaround with pickup and delivery within 6 hours.</span></p>
+        </div>
+        <div class="card">
+          <div class="card-icon">✨</div>
+          <h3><span class="ar-only">تنظيف جاف ومفروشات وأحذية</span><span class="en-only">Dry Clean, Bedding &amp; Shoes</span></h3>
+          <p><span class="ar-only">تنظيف جاف للبدل والفساتين والبشوت، بالإضافة إلى البطانيات والشنط والأحذية.</span><span class="en-only">Specialized dry cleaning for suits, bishts, duvets, sneakers, and bags.</span></p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🚐</div>
+          <h3><span class="ar-only">استلام وتوصيل من باب البيت</span><span class="en-only">Doorstep Pickup &amp; Delivery</span></h3>
+          <p><span class="ar-only">فترتان مرنتان يومياً (صباحية ومسائية) مع فرز القطع وإصدار فاتورة PDF رسمية.</span><span class="en-only">Flexible morning and evening slots with on-site sorting and official PDF invoices.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 0;">
+    <div class="container">
+      <div class="branches">
+        <h2 class="section-title" style="margin-bottom:6px;">
+          <span class="ar-only">فروعنا وأحياء التغطية في الرياض</span>
+          <span class="en-only">Our Riyadh Branches &amp; Coverage</span>
+        </h2>
+        <p class="section-sub" style="margin-bottom:10px;">
+          <span class="ar-only">نخدمكم يومياً عبر فروعنا المعتمدة في الرياض</span>
+          <span class="en-only">Serving Riyadh daily through our official branches</span>
+        </p>
+        <div class="branch-pills">
+          <span class="pill"><span class="ar-only">فرع الازدهار</span><span class="en-only">Al Izdihar Branch</span></span>
+          <span class="pill"><span class="ar-only">فرع وسط الرياض (التعاون، الفلاح، الوادي، الندى، المغرزات، قرطبة، غرناطة)</span><span class="en-only">Central Riyadh (Taawun, Falah, Wadi, Nada, Mughrizat, Qurtubah, Ghurnatah)</span></span>
+          <span class="pill"><span class="ar-only">فرع شمال الرياض (العارض، النرجس، ضاحية خزام)</span><span class="en-only">North Riyadh (Al Arid, Al Narjis, Khozam Suburb)</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 0;">
+    <div class="container">
+      <div class="contact-box">
+        <h2>
+          <span class="ar-only">خدمة العملاء والدعم الفني</span>
+          <span class="en-only">Customer Support</span>
+        </h2>
+        <p>
+          <span class="ar-only">نسعد بتواصلكم واستفساراتكم يومياً • المملكة العربية السعودية - الرياض</span>
+          <span class="en-only">We are happy to assist you daily • Riyadh, Saudi Arabia</span>
+        </p>
+        <div class="contact-grid">
+          <a class="btn btn-green" href="https://wa.me/966539003636" target="_blank" rel="noopener">WhatsApp: 0539003636</a>
+          <a class="btn btn-primary" href="tel:0539003636">Phone: 0539003636</a>
+          <a class="btn btn-outline" href="mailto:washtech102@gmail.com" style="background:#fff;color:#0f172a;">washtech102@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="privacy.html"><span class="ar-only">سياسة الخصوصية</span><span class="en-only">Privacy Policy</span></a>
+        <a href="terms.html"><span class="ar-only">الشروط والأحكام</span><span class="en-only">Terms &amp; Conditions</span></a>
+        <a href="delete-account.html"><span class="ar-only">حذف الحساب</span><span class="en-only">Delete Account</span></a>
+      </div>
+      <div>© 2026 WashTech Laundries (مغاسل واشتك) — All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleLang() {
+      const html = document.documentElement;
+      const isAr = html.lang === 'ar';
+      html.lang = isAr ? 'en' : 'ar';
+      html.dir = isAr ? 'ltr' : 'rtl';
+      document.getElementById('langBtn').textContent = isAr ? 'العربية' : 'English';
+    }
+  </script>
+</body>
+</html>
